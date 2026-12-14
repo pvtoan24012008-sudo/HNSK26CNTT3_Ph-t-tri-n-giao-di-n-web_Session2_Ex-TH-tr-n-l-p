@@ -1,0 +1,28 @@
+Nội dung của trang. Chép chữ từ đây vào index.html, không đổi câu chữ.
+Các dòng trong ngoặc đơn là ghi chú cho bạn, không đưa vào trang.
+
+Tên trang trên tab: Góc Máy Sạch
+
+Góc Máy Sạch
+
+(ảnh images/may-tinh.png đặt ở đây)
+
+Nhóm ba sinh viên nhận vệ sinh máy tính xách tay tại phòng sinh hoạt chung tầng 1, ký túc xá khu B. Nhóm chỉ nhận máy vào tối thứ Ba và tối thứ Năm.
+
+Bảng giá dịch vụ
+(bảng giá trong đề)
+
+Đặt lịch
+
+Cần chuẩn bị
+Sạc của máy
+Mật khẩu mở máy, nếu có đặt
+
+Các bước
+Chọn dịch vụ trong bảng giá.
+Điền phiếu đặt lịch trước ít nhất một ngày.
+Mang máy tới đúng giờ ghi trên phiếu.
+
+Liên hệ
+Mở phiếu đặt lịch
+(địa chỉ đích: https://example.com/goc-may-sach/phieu-dat-lich)
